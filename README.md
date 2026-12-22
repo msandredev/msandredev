@@ -7,7 +7,7 @@
 **Curitiba, Brazil (UTC-3)** · **Open to remote roles, Brazil and worldwide**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/msandredev)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:msandredev@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andremeirati@gmail.com)
 ![Open to Work](https://img.shields.io/badge/Open%20to%20Work-2ea44f?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
@@ -149,5 +149,5 @@ Também desenvolvo **apps Android para uso pessoal** e mantenho um **homelab em 
 ---
 
 <div align="center">
-<sub>📫 <a href="mailto:msandredev@gmail.com">msandredev@gmail.com</a> · <a href="https://www.linkedin.com/in/msandredev">linkedin.com/in/msandredev</a></sub>
+<sub>📫 <a href="mailto:andremeirati@gmail.com">andremeirati@gmail.com</a> · <a href="https://www.linkedin.com/in/msandredev">linkedin.com/in/msandredev</a></sub>
 </div>
