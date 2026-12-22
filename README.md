@@ -2,7 +2,7 @@
 
 # André Meira
 
-### Backend Developer · Java & Spring Boot · Microservices
+### Backend Developer · Java, Spring Boot & Micronaut · Microservices
 
 **Curitiba, Brazil (UTC-3)** · **Open to remote roles, Brazil and worldwide**
 
@@ -16,17 +16,20 @@
 
 ## About
 
-I am a backend developer working with **Java, Spring Boot and microservices**. I build REST APIs and event-driven services for financial, pricing and high-traffic domains. I worked on pricing-rules microservices for a large retail client at Assurance IT (IBM / Grupo Pão de Açúcar). I like services that are easy to reason about: clear boundaries, automated tests and boring deploys.
+I am a backend developer with 5 years of experience building REST APIs and event-driven microservices for high-traffic systems in finance, telecom and retail. I currently work at DTI Digital, allocated to Banco Inter's CRM Mobile team (Android and iOS), building Java and Micronaut integrations for the bank's mobile apps. Before backend, I spent 10 years in ERP support and relational databases, which gives me a practical view of business rules and production troubleshooting.
+
+I develop with AI assistance in Cursor, using agents, MCP and skills to standardize project rules, generate tests and speed up refactors. I review every diff and run the test suite before opening a PR.
 
 I also build **Android apps for personal use** and run a **homelab on an old phone**. Both have their own sections below.
 
-- **Backend:** REST APIs, microservices, event-driven architecture, clean architecture and hexagonal boundaries
-- **Integrations:** OAuth2, webhooks, CRM and payment APIs
-- **Quality:** JUnit 5, Mockito, MockMvc, SonarQube, CI pipelines
-- **AI engineering:** spec-driven development, agents and skills
+- **Backend:** Java 8 to 21, Spring Boot 3+, Spring Cloud, Spring Security, Spring Data JPA, Micronaut, REST and SOAP APIs, microservices, event-driven architecture
+- **Messaging:** Apache Kafka, RabbitMQ, AWS SQS
+- **Cloud and IaC:** AWS (EC2, ECS, EKS, S3, RDS, DynamoDB, VPC), Terraform, Docker, Kubernetes
+- **Data:** PostgreSQL, MySQL, Oracle, AWS RDS, MongoDB, DynamoDB
+- **Quality and observability:** JUnit 5, Mockito, SonarQube, Azure DevOps, Jenkins, ArgoCD, New Relic, ELK Stack
+- **AI-assisted development:** Cursor, agents, MCP, skills, spec-driven development
 - **Mobile:** Kotlin, Jetpack Compose, Kotlin Multiplatform, SQLDelight
-- **Currently exploring:** Kotlin Multiplatform, Rust, AWS
-- **Languages:** Portuguese (native) · English (professional)
+- **Languages:** Portuguese (native) · English (intermediate, B1)
 - **Education:** Java Technology Specialist, Federal University of Technology, Paraná (UTFPR), 2021-2023
 
 > Open to **backend engineer, software engineer or Java developer** roles, remote (Brazil or international) or hybrid in Curitiba.
@@ -36,10 +39,12 @@ I also build **Android apps for personal use** and run a **homelab on an old pho
 **Backend and messaging**
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Micronaut](https://img.shields.io/badge/Micronaut-0B1120?style=flat-square)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![AWS SQS](https://img.shields.io/badge/AWS_SQS-FF9900?style=flat-square)
 
 **Mobile**
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
@@ -57,10 +62,14 @@ I also build **Android apps for personal use** and run a **homelab on an old pho
 
 **Cloud, DevOps and homelab**
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
+![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square)
+![New Relic](https://img.shields.io/badge/New_Relic-1CE783?style=flat-square&logo=newrelic&logoColor=black)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
@@ -111,17 +120,20 @@ The hardware set the design. Python standard library instead of FastAPI to save 
 
 <br />
 
-**Desenvolvedor backend** com foco em **Java, Spring Boot e microsserviços**. Construo APIs REST e serviços orientados a eventos para domínios financeiros, de precificação e de alto tráfego. Trabalhei em microsserviços de regras de precificação para um grande cliente do varejo na Assurance IT (IBM / Grupo Pão de Açúcar). Gosto de serviços fáceis de entender e operar: fronteiras claras, testes automatizados e deploy sem drama.
+**Desenvolvedor backend** com 5 anos de experiência em APIs REST e microsserviços orientados a eventos para sistemas de alta volumetria nos setores financeiro, telecom e varejo. Atualmente atuo na DTI Digital, alocado no Banco Inter, no time de CRM Mobile (Android e iOS), desenvolvendo integrações backend com Java e Micronaut para os apps do banco. Antes do backend, acumulei 10 anos em suporte a sistemas ERP e bancos de dados relacionais, o que me dá visão prática de regras de negócio e de investigação de problemas em produção.
+
+Desenvolvo com apoio de IA no Cursor, usando agentes, MCP e skills para padronizar regras de projeto, gerar testes e acelerar refatorações. Reviso todo diff e rodo a suíte de testes antes de abrir PR.
 
 Também desenvolvo **apps Android para uso pessoal** e mantenho um **homelab em um celular antigo**.
 
-- **Backend:** APIs REST, microsserviços, arquitetura orientada a eventos, clean architecture e fronteiras hexagonais
-- **Integrações:** OAuth2, webhooks e APIs de CRM e pagamentos
-- **Qualidade:** JUnit 5, Mockito, MockMvc, SonarQube e pipelines de CI
-- **Engenharia com IA:** desenvolvimento guiado por especificação, agentes e skills
+- **Backend:** Java 8 ao 21, Spring Boot 3+, Spring Cloud, Spring Security, Spring Data JPA, Micronaut, APIs REST e SOAP, microsserviços, arquitetura orientada a eventos
+- **Mensageria:** Apache Kafka, RabbitMQ, AWS SQS
+- **Cloud e IaC:** AWS (EC2, ECS, EKS, S3, RDS, DynamoDB, VPC), Terraform, Docker, Kubernetes
+- **Dados:** PostgreSQL, MySQL, Oracle, AWS RDS, MongoDB, DynamoDB
+- **Qualidade e observabilidade:** JUnit 5, Mockito, SonarQube, Azure DevOps, Jenkins, ArgoCD, New Relic, ELK Stack
+- **IA no desenvolvimento:** Cursor, agentes, MCP, skills, spec-driven development
 - **Mobile:** Kotlin, Jetpack Compose, Kotlin Multiplatform e SQLDelight
-- **Estudando:** Kotlin Multiplatform, Rust e AWS
-- **Idiomas:** Português (nativo) · Inglês (profissional)
+- **Idiomas:** Português (nativo) · Inglês (intermediário, B1)
 - **Formação:** Especialista em Tecnologia Java, Universidade Tecnológica Federal do Paraná (UTFPR), 2021-2023
 
 **Aberto a vagas** de desenvolvedor backend, engenheiro de software ou desenvolvedor Java, remoto (Brasil ou exterior) ou híbrido em Curitiba.
@@ -130,7 +142,7 @@ Também desenvolvo **apps Android para uso pessoal** e mantenho um **homelab em 
 
 **Homelab:** um Redmi Note 6 Pro (`tulip`) rodando 24/7 com Android 9, Magisk, Termux, Debian via proot e runit. Serve uma lista IPTV e EPG em Python puro (31 canais DRM-free da Ligga Play) para o app FreeMyTV no Fire TV Stick, além do painel de contas do condomínio, do monitor local de vagas e de um painel de controle do PC. Backup diário, SSH na porta 8022, acesso externo via Tailscale e carga limitada entre 58% e 65% para proteger a bateria.
 
-**Stack:** Java · Spring Boot · Kotlin · Kotlin Multiplatform · Jetpack Compose · Kafka · RabbitMQ · PostgreSQL · Oracle · SQL Server · MongoDB · AWS · Docker · Kubernetes · Jenkins · JUnit 5 · Mockito · Python · Linux
+**Stack:** Java · Spring Boot · Micronaut · Kotlin · Kotlin Multiplatform · Jetpack Compose · Kafka · RabbitMQ · AWS SQS · AWS · Terraform · Docker · Kubernetes · PostgreSQL · Oracle · SQL Server · MongoDB · DynamoDB · Azure DevOps · Jenkins · ArgoCD · New Relic · ELK Stack · JUnit 5 · Mockito · SonarQube · Python · Linux
 
 </details>
 
